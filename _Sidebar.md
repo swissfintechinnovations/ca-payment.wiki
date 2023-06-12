@@ -7,6 +7,12 @@
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
+**Documentation**
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
+
+**Release Management**
+- [Release Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Release-Roadmap)
+
 **Repo Wikis**
 - [General Wiki](https://github.com/swissfintechinnovations/.github/wiki)
 - [ca-mortgage Wiki](https://github.com/swissfintechinnovations/ca-mortgage/wiki)
