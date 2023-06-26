@@ -3,11 +3,11 @@ For the release management we use semantic versioning. If you need more informat
 
 ## Release Planning
 Releases will be planned one year ahead. Every end of year,  November, a Release Roadmap will be defined as in [the example](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Example). This planning includes:
-- Mayor versions with release date
+- Major versions with release date
 - Minor versions with release date
 - optional: planning of features of specific releases
 
-All parties are bound to the defined Mayor release dates. Minor release dates can be omitted or postponed if there are justified reasons. Bugfix release are made ad-hoc whenever they are needed.
+All parties are bound to the defined Major release dates. Minor release dates can be omitted or postponed if there are justified reasons. Bugfix release are made ad-hoc whenever they are needed.
 
 ## Release
 When a scheduled release date is reached the following steps are performed to ensure a reviewed and high quality release:
