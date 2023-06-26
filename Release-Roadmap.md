@@ -23,7 +23,7 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 (Example)
 
 - v1.5.0 - dd. mmm yy : bugfix
-- v1.4.0 - 27. Mar 23 : mayor release
+- v1.4.0 - 27. Mar 23 : major release
 - v1.3.0 - 09. Feb 23 : feature improvement
 
 
