@@ -1,1 +1,19 @@
-Todo
+**Draft**
+For the release management we use semantic versioning. If you need more information please consider our [API versioning Wiki page](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning).
+
+## Release Planning
+Releases will be planned one year ahead. Every end of year,  November, a Release Roadmap will be defined as in [the example](https://github.com/swissfintechinnovations/.github/wiki/Release-Roadmap-Example). This planning includes:
+- Mayor versions with release date
+- Minor versions with release date
+- optional: planning of features of specific releases
+
+All parties are bound to the defined Mayor release dates. Minor release dates can be omitted or postponed if there are justified reasons. Bugfix release are made ad-hoc whenever they are needed.
+
+## Release
+When a scheduled release date is reached the following steps are performed to ensure a reviewed and high quality release:
+- **3-4 weeks before** planned release: Prefinal version for review to all community members
+- **2 weeks before** planned release: there will be at least 1 week time to collect feedback from all members. Deadline: 2 Weeks before release.
+- Before release: input of the feedback received
+- **3 days before** release, optional: Create release draft and get 'go' from all members
+- On the **day of release**: Release will be published
+
