@@ -30,7 +30,7 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 ### Release v1.5.0
 
 - add _RCVD_ select option to paymentSubmissionStatus
--  make _additionalEntryInformation_ mandatory
+- make _additionalEntryInformation_ mandatory
 - remove GET /payments/{submissionId} endpoint
 - added more response examples
 
