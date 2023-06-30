@@ -11,9 +11,9 @@ All parties are bound to the defined Major release dates. Minor release dates ca
 
 ## Release
 When a scheduled release date is reached the following steps are performed to ensure a reviewed and high quality release:
-- **3-4 weeks before** planned release: Prefinal version for review to all community members
-- **2 weeks before** planned release: there will be at least 1 week time to collect feedback from all members. Deadline: 2 Weeks before release.
-- Before release: input of the feedback received
+- **3-4 weeks before** lanned release: Prefinal version for review to all community members
+- **2 weeks before** planned release: There will be at least 1 week time to collect feedback from all members. Deadline: 2 Weeks before release.
+- Before release: Input of the feedback received
 - **3 days before** release, optional: Create release draft and get 'go' from all members
 - On the **day of release**: Release will be published
 
