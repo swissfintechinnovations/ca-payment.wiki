@@ -29,10 +29,10 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 
 ### Release v1.5.0
 
-This is a sample description for the 2023 v1.5.0. It will be used to create the release notes for Release v1.5.0. Here will be added general information about the release or explanations for users.
-
-- xx
-
+- add _RCVD_ select option to paymentSubmissionStatus
+-  make _additionalEntryInformation_ mandatory
+- remove GET /payments/{submissionId} endpoint
+- added more response examples
 
 ### Release v1.4.0 -- latest
 
