@@ -1,11 +1,3 @@
-### Release v1.5.1
-
-No API Spec changes. This release introduces only structural and infrastructure improvements.
-
-- move GitHub Action yamllint locally to repo, config stays globally stored at _[.github](https://github.com/swissfintechinnovations/.github/blob/main/workflows/.yamllint)_ repo
-- initialize release GitHub Action for further releases and define release process
-
-
 ## 2024
 
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
