@@ -27,7 +27,7 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 - v1.3.0 - 09. Feb 23 : feature improvement
 
 
-### Release v1.5.1
+### Release v1.5.1 -- latest
 
 No API Spec changes. This release introduces only structural and infrastructure improvements.
 
@@ -42,7 +42,7 @@ No API Spec changes. This release introduces only structural and infrastructure 
 - remove GET /payments/{submissionId} endpoint
 - added more response examples
 
-### Release v1.4.0 -- latest
+### Release v1.4.0
 
 - Add 202 and 204 http response code
 - Add Examples to 400, 404 and 501 responses
