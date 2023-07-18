@@ -17,3 +17,4 @@ When a scheduled release date is reached the following steps are performed to en
 - **3 days before** release, optional: Create release draft and get 'go' from all members
 - On the **day of release**: Release will be published
 
+![release-timeline](https://github.com/swissfintechinnovations/ca-payment/assets/116151702/956de282-960f-4a55-aaae-8646c89714f2)
