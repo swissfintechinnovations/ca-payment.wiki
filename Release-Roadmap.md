@@ -21,10 +21,15 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example)
 
-- v1.5.1 - 17. Jul 23 : bugfix
+- v1.5.2 - 21. Jul 23 : bugfix response code examples
+- v1.5.1 - 21. Jul 23 : infrastructure
 - v1.5.0 - 30. Jun 23 : feature improvement
 - v1.4.0 - 27. Mar 23 : major release
 - v1.3.0 - 09. Feb 23 : feature improvement
+
+### Release v1.5.2 -- latest
+
+- fix status code examples
 
 
 ### Release v1.5.1 -- latest
@@ -41,6 +46,7 @@ No API Spec changes. This release introduces only structural and infrastructure 
 - make _additionalEntryInformation_ mandatory
 - remove GET /payments/{submissionId} endpoint
 - added more response examples
+
 
 ### Release v1.4.0
 
