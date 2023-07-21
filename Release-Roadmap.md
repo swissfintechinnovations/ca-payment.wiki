@@ -32,7 +32,7 @@ This release skips all versions until v4.0.0 for compatibility reasons with SIX.
 - fix status code examples
 
 
-### Release v1.5.1 -- latest
+### Release v1.5.1
 
 No API Spec changes. This release introduces only structural and infrastructure improvements.
 
