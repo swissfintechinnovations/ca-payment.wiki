@@ -8,7 +8,7 @@
 
 ### Release v4.0.0
 
-This release skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
+This Version skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
 
 - make _designation_ field mandatory [PR #39](https://github.com/swissfintechinnovations/ca-payment/pull/39)
 - merge endpoints [PR #53](https://github.com/swissfintechinnovations/ca-payment/pull/53)
