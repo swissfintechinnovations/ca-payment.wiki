@@ -10,6 +10,6 @@
 **Documentation**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
-**Release Management**
-- [Release Management](https://github.com/swissfintechinnovations/ca-payment/wiki/Release-Management)
-- [Release Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Release-Roadmap)
+**Versioning Management**
+- [Versioning Management](https://github.com/swissfintechinnovations/ca-payment/wiki/Release-Management)
+- [versioning Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Release-Roadmap)
