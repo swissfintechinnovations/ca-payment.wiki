@@ -6,8 +6,8 @@
 
 **Versioning Management**
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
-- [Versioning Management](https://github.com/swissfintechinnovations/ca-payment/wiki/Planning)
-- [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Roadmap)
+- [Planning](https://github.com/swissfintechinnovations/ca-payment/wiki/Planning)
+- [Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Roadmap)
 
 **Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
