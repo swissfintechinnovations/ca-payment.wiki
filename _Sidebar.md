@@ -1,7 +1,7 @@
 **Wiki**
 - [Home](https://github.com/swissfintechinnovations/ca-payment/wiki)
 
-**Documentation**
+**API specific Information**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
 **Version Management**
