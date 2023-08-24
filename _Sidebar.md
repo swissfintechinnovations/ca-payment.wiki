@@ -4,7 +4,7 @@
 **Documentation**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
-**Versioning Management**
+**Version Management**
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 - [Planning](https://github.com/swissfintechinnovations/ca-payment/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Roadmap)
