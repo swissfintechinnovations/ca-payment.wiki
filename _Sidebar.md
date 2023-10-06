@@ -9,7 +9,6 @@
 - [Workflows](https://github.com/swissfintechinnovations/ca-payment/wiki/Workflows)
 
 **Version Management**
-- [Version Management](https://github.com/swissfintechinnovations/ca-payment/wiki/Version-Management)
 - [Planning](https://github.com/swissfintechinnovations/ca-payment/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-payment/wiki/Roadmap)
 
