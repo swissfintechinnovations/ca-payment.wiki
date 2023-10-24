@@ -15,7 +15,8 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 This Version skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
 
 - make _designation_ field mandatory [PR #39](https://github.com/swissfintechinnovations/ca-payment/pull/39)
-- merge endpoints [PR #53](https://github.com/swissfintechinnovations/ca-payment/pull/53)
+- merge endpoints /accounts and /consents [PR #23](https://github.com/swissfintechinnovations/ca-payment/pull/23)
+- add healthcheck endpoints [PR #1](https://github.com/swissfintechinnovations/ca-payment/pull/1)
 
 
 --- 
@@ -30,6 +31,7 @@ This Version skips all versions until v4.0.0 for compatibility reasons with SIX.
 - v1.5.0 - 30. Jun 23 : feature improvement
 - v1.4.0 - 27. Mar 23 : major release
 - v1.3.0 - 09. Feb 23 : feature improvement
+
 
 ### Release v1.5.2 -- latest
 
