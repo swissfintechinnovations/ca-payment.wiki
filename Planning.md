@@ -13,8 +13,7 @@ When a scheduled release date is reached the following steps are performed to en
 
 ![release-timeline](https://github.com/swissfintechinnovations/ca-payment/assets/116151702/956de282-960f-4a55-aaae-8646c89714f2)
 
-- **3-4 weeks before** planned release: Prefinal version for review to all community members
-- **2 weeks before** planned release: There will be at least 1 week time to collect feedback from all members. Deadline: 2 Weeks before release.
-- Before release: Input of the feedback received
-- **3 days before** release, optional: Create release draft and get 'go' from all members
-- On the **day of release**: Release will be published
+- **3-4 weeks before** planned release: Prefinal version for review provided to all community members. This consists of the different issues to be included and closed with the next release.
+- **2 weeks before** planned release: Deadline for feedback from community members to planned release.
+- **3 days before** release, optional: Release draft will be created and 'go' collected from all community members.
+- On the **day of release**: Release will be published.
