@@ -26,7 +26,7 @@ This Version skips all versions until v4.0.0 for compatibility reasons with SIX.
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example)
 
-- v1.6.0 - 10. Nov 23 : regex exchange rate adjustment
+- v1.6.0 -  Dez 23 : regex exchange rate adjustment
 - v1.5.2 - 21. Jul 23 : bugfix response code examples
 - v1.5.1 - 21. Jul 23 : infrastructure
 - v1.5.0 - 30. Jun 23 : feature improvement
