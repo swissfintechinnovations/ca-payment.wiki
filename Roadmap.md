@@ -34,9 +34,10 @@ This Version skips all versions until v4.0.0 for compatibility reasons with SIX.
 - v1.3.0 - 09. Feb 23 : feature improvement
 
 
-### Release v1.6.0 
+### Release v1.6.0
 
 - Adjustment regex exchange rate
+- fix release pipeline (wiki page naming)
 
 
 ### Release v1.5.2 -- latest
