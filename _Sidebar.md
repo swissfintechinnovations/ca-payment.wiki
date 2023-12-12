@@ -2,7 +2,7 @@
 - [Home](https://github.com/swissfintechinnovations/ca-payment/wiki)
 
 **API specific Information**
-- [API Description](https://github.com/swissfintechinnovations/ca-payment/wiki/API-Description)
+- [Introduction](https://github.com/swissfintechinnovations/ca-payment/wiki/Introduction)
 - [Overview](https://github.com/swissfintechinnovations/ca-payment/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-payment/wiki/Workflows)
