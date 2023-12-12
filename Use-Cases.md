@@ -32,33 +32,36 @@ The following section shows the use cases covered.
 
 ## Use Case Category - Account Data (balance)
 
-Customer Core Use Cases
-Show account data (balance) of one of my accounts
+### Customer Core Use Cases
 
-TPP Functionality
-Retrieve account data of a specific account
+* Show account data (balance) of one of my accounts
 
-FI API Paths
-/accounts/v[x]/{accountId}/balance
+### TPP Functionality
+
+* Retrieve account data of a specific account
+
+### FI API Paths
+
+* /accounts/v[x]/{accountId}/balance
 
 (e.g. /accounts/v1/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
 
-Use Case Category - Account Transactions
+## Use Case Category - Account Transactions
 
-Customer Core Use Cases
-Show transactions of one of my accounts
+### Customer Core Use Cases
 
-TPP Functionality
-Retrieve transactions (to and from) of a specific account
+* Show transactions of one of my accounts
 
-Retrieve details of a specific transaction
+### TPP Functionality
 
-FI API Paths
-/accounts/v[x]/{accountId}/transactions
+* Retrieve transactions (to and from) of a specific account
+
+* Retrieve details of a specific transaction
+
+### FI API Paths
+* /accounts/v[x]/{accountId}/transactions
 
 (e.g. /accounts/v1/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
-
-
 
 # Payment API
 
