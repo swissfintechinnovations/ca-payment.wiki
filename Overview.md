@@ -1,5 +1,5 @@
 # Structure of the APIs
-The APIs offered are structured into blocks as shown in the following figure. These blocks are developed independently and can be implemented individually by the pension fund.
+The APIs offered are structured into blocks as shown in the following figure. These blocks are developed independently and can also be implemented individually.
 
 ![API Structure](https://github.com/swissfintechinnovations/ca-payment/blob/bcec609295eabb0664c7db291e4fce4ee93ee79e/XS2A.and.Payment-API.png)
 ## XS2A API
