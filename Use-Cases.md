@@ -1,4 +1,6 @@
-## Use Case Overview for the XS2A API
+# XS2A API
+
+## Use Case Overview
 
 The following section shows the use cases covered.
 
@@ -11,7 +13,55 @@ The following section shows the use cases covered.
 **Account Transactions**
 * Show transactions of one of my accounts
 
-## Use Case Overview for the Payment API
+?????
+
+
+### Customer Core Use Cases
+Show my accounts
+
+TPP Functionality
+Return the list of all accounts accessible for the logged in user
+
+Retrieve a specific account with details
+
+FI API Paths
+/accounts/v[x]
+
+(e.g. /accounts/v1 where v1 is the major version 1 of the API)
+
+Use Case Category - Account Data (balance)
+
+Customer Core Use Cases
+Show account data (balance) of one of my accounts
+
+TPP Functionality
+Retrieve account data of a specific account
+
+FI API Paths
+/accounts/v[x]/{accountId}/balance
+
+(e.g. /accounts/v1/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
+
+Use Case Category - Account Transactions
+
+Customer Core Use Cases
+Show transactions of one of my accounts
+
+TPP Functionality
+Retrieve transactions (to and from) of a specific account
+
+Retrieve details of a specific transaction
+
+FI API Paths
+/accounts/v[x]/{accountId}/transactions
+
+(e.g. /accounts/v1/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
+
+
+
+# Payment API
+
+## Use Case Overview
 
 The following section shows the basic use cases covered.
 
