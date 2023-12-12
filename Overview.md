@@ -1,10 +1,9 @@
 # Structure of the APIs
 The APIs offered are structured into blocks as shown in the following figure. These blocks are developed independently and can be implemented individually by the pension fund.
 
-![API Structure](https://github.com/swissfintechinnovations/ca-pension/assets/145990118/7b896aa7-9fa1-4135-b826-b90707bd5650)
+![API Structure](https://github.com/swissfintechinnovations/ca-payment/blob/653d5a3b6b1ec158a04bdddb241d796652b7ac4d/XS2A.and.Payment-API.png)
+## XS2A API
+With the Access-to-Account API, read only operations on the given account can be performed.
 
-## Consent API
-With the Consent API, an application queries for which data the user has given access rights.
-
-## Policies API
-The policy data API can be used to query information about the insured person and the insurance policy. In addition, insurance certificates can be generated as PDF files or already generated ones can be downloaded.
+## Payment API
+The Payment API, payment submission as well as payment initiation services can be addressed.
