@@ -95,6 +95,8 @@ The following section shows the basic use cases covered.
 
 ## Use Case Category - Payment Submission
 
+![UC1P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC1.png)
+
 ### Customer Core Use Cases
 
 * Submit payments
@@ -137,6 +139,8 @@ The following section shows the basic use cases covered.
 
 ## Use Case Category - Statements
 
+![UC2P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC2.png)
+
 ### Customer Core Use Cases
 
 * Show all entries booked to the account (e.g. balance information)
@@ -154,6 +158,8 @@ The following section shows the basic use cases covered.
 (e.g. /iso20022/v1/statements where v1 is the major version 1 of the API)
 
 ## Use Case Category - Standing Orders
+
+![UC3P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC3.png)
 
 ### Customer Core Use Cases
 
