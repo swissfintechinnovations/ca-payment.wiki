@@ -33,4 +33,4 @@ Collection for all*  other payments with following characteristics:
 Contains a domestic or foreign creditor bank account, Swiss debtor IBAN (CH or LI), contains a creditor agent, all currencies allowed.
 
 ## Overview of Payment Types
-The following overview shows the payment types as defined by [Swiss Payment Standard](https://www.six-group.com/en/products-services/banking-services/standardization/iso-payments.html) (SPS)
+The overview of the payment types as defined by _Swiss Payment Standards_ can be found [here](https://www.six-group.com/de/products-services/banking-services/payment-standardization/standards/iso-20022.html) (SPS)
