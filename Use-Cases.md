@@ -13,8 +13,7 @@ The following section shows the use cases covered.
 **Account Transactions**
 * Show transactions of one of my accounts
 
-?????
-
+## Use Case Category - My Accounts
 
 ### Customer Core Use Cases
 
@@ -31,7 +30,7 @@ The following section shows the use cases covered.
 
 (e.g. /accounts/v1 where v1 is the major version 1 of the API)
 
-Use Case Category - Account Data (balance)
+## Use Case Category - Account Data (balance)
 
 Customer Core Use Cases
 Show account data (balance) of one of my accounts
