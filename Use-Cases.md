@@ -163,21 +163,21 @@ The following section shows the basic use cases covered.
 
 ### Customer Core Use Cases
 
-Submit and manage standing orders
+* Submit and manage standing orders
 
 ###TPP Functionality
 
-Create a new Standing Order
+* Create a new Standing Order
 
-Delete a specific standing order submission
+* Delete a specific standing order submission
 
-Retrieve a specific standing order submittsion
+* Retrieve a specific standing order submittsion
 
-Retrieve a specific standing order submission’s status
+* Retrieve a specific standing order submission’s status
 
 ### FI API Paths
 
-/standing-orders/v[x]
+* /standing-orders/v[x]
 
 (e.g. /standing-orders/v1 where v1 is the major version 1 of the API)
 
