@@ -3,31 +3,37 @@
 The following section shows the use cases covered.
 
 **My Accounts**
-1. Show my accounts
+* Show my accounts
 
 **Account Data**
-1. Show account data (balance) of one of my accounts
+* Show account data (balance) of one of my accounts
 
 **Account Transactions**
-1. Show transactions of one of my accounts
+* Show transactions of one of my accounts
+
+***
 
 ## Use Case Overview for the Payment API
+
 The following section shows the basic use cases covered.
 
-Payment Submission
-Submit payments
+**Payment Submission**
 
-Show submitted payments incl. status
+* Submit payments
 
-Delete submitted payments before execution
+* Show submitted payments incl. status
 
-Payment Statements
-Show all entries booked to the account (e.g. balance information)
+* Delete submitted payments before execution
 
-Standing Orders
-Submit standing orders
+**Payment Statements**
 
-Show submitted standing orders incl. status 
+* Show all entries booked to the account (e.g. balance information)
+
+**Standing Orders**
+
+* Submit standing orders
+
+* Show submitted standing orders incl. status 
 
 Advanced Use Cases
 Certainly, with additional TPP logic, advanced use cases are possible as:
