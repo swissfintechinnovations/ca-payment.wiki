@@ -165,7 +165,7 @@ The following section shows the basic use cases covered.
 
 * Submit and manage standing orders
 
-###TPP Functionality
+### TPP Functionality
 
 * Create a new Standing Order
 
