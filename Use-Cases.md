@@ -3,13 +3,13 @@
 The following section shows the use cases covered.
 
 **My Accounts**
-Show m1. y accounts
+1. Show my accounts
 
 **Account Data**
-Show account data (balance) o1. f one of my accounts
+1. Show account data (balance) of one of my accounts
 
 **Account Transactions**
-Show transactions of one of m1. y accounts
+1. Show transactions of one of my accounts
 
 ## Use Case Overview for the Payment API
 The following section shows the basic use cases covered.
