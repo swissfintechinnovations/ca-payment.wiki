@@ -11,8 +11,6 @@ The following section shows the use cases covered.
 **Account Transactions**
 * Show transactions of one of my accounts
 
-***
-
 ## Use Case Overview for the Payment API
 
 The following section shows the basic use cases covered.
@@ -35,11 +33,12 @@ The following section shows the basic use cases covered.
 
 * Show submitted standing orders incl. status 
 
-Advanced Use Cases
+## Advanced Use Cases
+
 Certainly, with additional TPP logic, advanced use cases are possible as:
 
-Customer initiates payment at merchant and authorizes it at bank
+* Customer initiates payment at merchant and authorizes it at bank
 
-Customer pays to another end customer (Peer-to-peer)
+* Customer pays to another end customer (Peer-to-peer)
 
-Customer approves direct debit at bank
+* Customer approves direct debit at bank
