@@ -93,16 +93,6 @@ The following section shows the basic use cases covered.
 
 * Show submitted standing orders incl. status 
 
-## Advanced Use Cases
-
-Certainly, with additional TPP logic, advanced use cases are possible as:
-
-* Customer initiates payment at merchant and authorizes it at bank
-
-* Customer pays to another end customer (Peer-to-peer)
-
-* Customer approves direct debit at bank
-
 ## Use Case Category - Payment Submission
 
 ### Customer Core Use Cases
@@ -184,3 +174,13 @@ Retrieve a specific standing order submission’s status
 /standing-orders/v[x]
 
 (e.g. /standing-orders/v1 where v1 is the major version 1 of the API)
+
+## Advanced Use Cases
+
+Certainly, with additional TPP logic, advanced use cases are possible as:
+
+* Customer initiates payment at merchant and authorizes it at bank
+
+* Customer pays to another end customer (Peer-to-peer)
+
+* Customer approves direct debit at bank
