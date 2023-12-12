@@ -2,11 +2,11 @@
 - [Home](https://github.com/swissfintechinnovations/ca-payment/wiki)
 
 **API specific Information**
-- [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 - [API Description](https://github.com/swissfintechinnovations/ca-payment/wiki/API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-payment/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-payment/wiki/Workflows)
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
 **Version Management**
 - [Planning](https://github.com/swissfintechinnovations/ca-payment/wiki/Planning)
