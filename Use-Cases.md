@@ -17,15 +17,17 @@ The following section shows the use cases covered.
 
 
 ### Customer Core Use Cases
-Show my accounts
 
-TPP Functionality
-Return the list of all accounts accessible for the logged in user
+* Show my accounts
 
-Retrieve a specific account with details
+### TPP Functionality
+* Return the list of all accounts accessible for the logged in user
 
-FI API Paths
-/accounts/v[x]
+* Retrieve a specific account with details
+
+### FI API Paths
+
+* /accounts/v[x]
 
 (e.g. /accounts/v1 where v1 is the major version 1 of the API)
 
