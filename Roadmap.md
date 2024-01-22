@@ -7,7 +7,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example, to be defined and aligned with SPS, Release Cycle FI)
 
-- v4.0.0 - 29. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
+- v4.0.0 - 22. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
 
 ### Release v4.0.0
