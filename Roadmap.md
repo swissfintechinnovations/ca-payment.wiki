@@ -7,16 +7,19 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example, to be defined and aligned with SPS, Release Cycle FI)
 
-- v4.0.0 - dd. mmm yy : version aligment with SIX bLink
+- v4.0.0 - 29. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
 
 ### Release v4.0.0
 
-This Version skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
+This major version skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
 
-- make _designation_ field mandatory [PR #39](https://github.com/swissfintechinnovations/ca-payment/pull/39)
-- merge endpoints /accounts and /consents [PR #23](https://github.com/swissfintechinnovations/ca-payment/pull/23)
-- add healthcheck endpoints [PR #1](https://github.com/swissfintechinnovations/ca-payment/pull/1)
+- adapted description of location header [PR #78](https://github.com/swissfintechinnovations/ca-payment/pull/78)
+- various adjustments to the explanations to make the specification clearer [PR #73](https://github.com/swissfintechinnovations/ca-payment/pull/73)
+- adapt iso20022ReportReference response [PR #72](https://github.com/swissfintechinnovations/ca-payment/pull/72)
+- add new account type code property [PR #71](https://github.com/swissfintechinnovations/ca-payment/pull/71)
+- adapted description for account designation property [PR #70](https://github.com/swissfintechinnovations/ca-payment/pull/70)
+- allign account item to deliver the same information (accountOwner, allowedCurrencies) [PR #53](https://github.com/swissfintechinnovations/ca-payment/pull/53)
 
 
 --- 
