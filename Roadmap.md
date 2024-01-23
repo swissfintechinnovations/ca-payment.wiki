@@ -81,6 +81,9 @@ No API Spec changes. This release introduces only structural and infrastructure 
 
 ## 2022
 
+![release_2022-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c70da086-c50d-40ee-8e38-fc6165542f20)
+_API Release Roadmap 2022_
+
 - v1.2.1 - 28. Oct 22 : bugfix
 - v1.2.0 - 29. Jul 22 : minor release
 
