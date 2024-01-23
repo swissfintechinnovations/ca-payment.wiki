@@ -26,7 +26,7 @@ This major version skips all versions until v4.0.0 for compatibility reasons wit
 
 ## 2023
 
-![release_2023-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/7b7c5d98-5000-4045-837d-844b436e1df2)
+![release_2023-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c9779406-0289-434e-94b8-09edaabd3ef7)
 _API Release Roadmap 2023_
 
 - v1.6.0 -  8. Dez 23 : regex exchange rate adjustment
@@ -80,9 +80,6 @@ No API Spec changes. This release introduces only structural and infrastructure 
 ---
 
 ## 2022
-
-![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
-(Example)
 
 - v1.2.1 - 28. Oct 22 : bugfix
 - v1.2.0 - 29. Jul 22 : minor release
