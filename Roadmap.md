@@ -4,7 +4,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2024
 
-![release_2024-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c05ca007-d977-412c-b9f2-9795870488da)
+![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/b4980d29-b587-42c0-90ae-9f4195e4c5eb)
 _API Release Roadmap 2024_
 
 - v4.0.0 - 22. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
