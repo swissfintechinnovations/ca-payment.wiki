@@ -1,3 +1,1 @@
-**Draft**  
-
-Currently, this page is still under construction. It will be populated with information soon.
+This section of the wiki holds information about the XS2A API (AIS) as well as about the Payment API (PIS).
