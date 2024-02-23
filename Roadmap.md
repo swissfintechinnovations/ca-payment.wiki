@@ -11,12 +11,12 @@ _API Release Roadmap 2024_
 - v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
 
-### Release v4.0.1
+### Release v4.0.1 -- latest
 
 - minor correction of status code 204 definition to be compliant with [RFC specification](https://www.rfc-editor.org/rfc/rfc9110.html#name-204-no-content) [PR #82](https://github.com/swissfintechinnovations/ca-payment/pull/82)
 
 
-### Release v4.0.0 -- latest
+### Release v4.0.0
 
 This major version skips all versions until v4.0.0 for compatibility reasons with SIX. As of this release SIX will adapt the versioning of SFTI and thus API versions are aligned and easier to compare/reference.  
 
