@@ -7,7 +7,13 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/7c902837-2976-408c-b264-6ef68dcd400b)
 _API Release Roadmap 2024_
 
-- v4.0.0 - 22. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
+- v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
+- v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
+
+
+### Release v4.0.1
+
+- minor correction of status code 204 definition to be compliant with [RFC specification](https://www.rfc-editor.org/rfc/rfc9110.html#name-204-no-content) [PR #82](https://github.com/swissfintechinnovations/ca-payment/pull/82)
 
 
 ### Release v4.0.0
