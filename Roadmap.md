@@ -3,8 +3,8 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2024
+![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/a94bbf8a-9f42-427c-a1d9-0800246fad2b)
 
-![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/7c902837-2976-408c-b264-6ef68dcd400b)
 _API Release Roadmap 2024_
 
 - v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
