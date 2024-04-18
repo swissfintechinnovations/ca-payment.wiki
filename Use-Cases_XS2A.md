@@ -68,5 +68,3 @@ The following section shows the use cases covered.
 * /accounts/v[x]/{accountId}/transactions
 
 (e.g. /accounts/v1/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
-
-# Payment API
