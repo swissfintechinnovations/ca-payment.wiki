@@ -11,9 +11,9 @@ This results in a holistic asset cockpit that provides the optimum basis for sus
 
 In terms of APIs, three already existing sources may be involved:
 
-* XS2A-API for current accounts, electronic savings accounts and pension accounts (3rd pillar). 
+* **XS2A-API** for current accounts, electronic savings accounts and pension accounts (3rd pillar). 
 
-* openPK-API for company pension accounts (2nd pillar)
+* **openPK-API** for company pension accounts (2nd pillar)
 
-* OpenWealth-API for other customer assets such as shares, bonds, structured products
+* **OpenWealth-API** for other customer assets such as shares, bonds, structured products
 
