@@ -1,4 +1,4 @@
-# Use Case Category - My Accounts
+# Use Case Category: My Accounts
 
 ![UC1](https://github.com/swissfintechinnovations/ca-payment/blob/b9642930221a1e5271c5e8adb47f78f432fe12eb/XS2A-UC1.png)
 
@@ -17,7 +17,7 @@
 
 (e.g. /accounts/v1 where v1 is the major version 1 of the API)
 
-# Use Case Category - Account Data (balance)
+# Use Case Category: Account Data (balance)
 
 ![UC2](https://github.com/swissfintechinnovations/ca-payment/blob/b9642930221a1e5271c5e8adb47f78f432fe12eb/XS2A-UC2.png)
 
@@ -35,7 +35,7 @@
 
 (e.g. /accounts/v1/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
 
-# Use Case Category - Account Transactions
+# Use Case Category: Account Transactions
 
 ![UC3](https://github.com/swissfintechinnovations/ca-payment/blob/b9642930221a1e5271c5e8adb47f78f432fe12eb/XS2A-UC3.png)
 
