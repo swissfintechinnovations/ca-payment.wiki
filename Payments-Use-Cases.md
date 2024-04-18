@@ -1,10 +1,8 @@
-# Payment API
-
-## Use Case Category - Payment Submission
+# Use Case Category - Payment Submission
 
 ![UC1P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC1.png)
 
-### Customer Core Use Cases
+## Customer Core Use Cases
 
 * Submit payments
 
@@ -14,7 +12,7 @@
 
 * Show all initated payments
 
-### TPP Functionality
+## TPP Functionality
 
 * Submit ISO20022 XML payment instruction (PAIN.001)
 
@@ -34,7 +32,7 @@
 
 * Return the list of all initated payments of all types
 
-### FI API Paths
+## FI API Paths
 
 * /iso20022/v[x]/payments
 
@@ -44,35 +42,35 @@
 
 (e.g. /iso20022/v1/payments where v1 is the major version 1 of the API)
 
-## Use Case Category - Statements
+# Use Case Category - Statements
 
 ![UC2P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC2.png)
 
-### Customer Core Use Cases
+## Customer Core Use Cases
 
 * Show all entries booked to the account (e.g. balance information)
 
-### TPP Functionality
+## TPP Functionality
 
 * Get list of resource links to account statements (CAMT.053)
 
 * Retrieve a specific CAMT.053 document
 
-### FI API Paths
+## FI API Paths
 
 * /iso20022/v[x]/statements
 
 (e.g. /iso20022/v1/statements where v1 is the major version 1 of the API)
 
-## Use Case Category - Standing Orders
+# Use Case Category - Standing Orders
 
 ![UC3P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC3.png)
 
-### Customer Core Use Cases
+## Customer Core Use Cases
 
 * Submit and manage standing orders
 
-### TPP Functionality
+## TPP Functionality
 
 * Create a new Standing Order
 
@@ -82,13 +80,13 @@
 
 * Retrieve a specific standing order submission’s status
 
-### FI API Paths
+## FI API Paths
 
 * /standing-orders/v[x]
 
 (e.g. /standing-orders/v1 where v1 is the major version 1 of the API)
 
-## Advanced Use Cases
+# Advanced Use Cases
 
 Certainly, with additional TPP logic, advanced use cases are possible as:
 
