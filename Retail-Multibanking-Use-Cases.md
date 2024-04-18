@@ -9,7 +9,7 @@ In addition, other customer assets such as shares, bonds, structured products am
 
 This results in a holistic asset cockpit that provides the optimum basis for sustainable investment advice.
 
-In terms of APIs, three already existing sources may be involved:
+As far as the APIs are concerned, the banking side is already set so that three existing sources can be included:
 
 * **XS2A-API** for current accounts, electronic savings accounts and pension accounts (3rd pillar)
 
@@ -17,3 +17,6 @@ In terms of APIs, three already existing sources may be involved:
 
 * **CustodyServices-API** from OpenWealth for other customer assets such as shares, bonds and structured products
 
+On the insurance side, no conceptual work has yet been done on an API that could provide information on the products that make up the customer's insurance cover. In view of the finite complexity of the insurers' product world, however, it should be possible to develop an API with read-only access to the required data objects at a manageable effort. As a first step, it would even be sufficient to be able to access databases that are only updated once a day, as the status of insured persons rarely changes. This data replica can then be supplemented at a later date with functionalities for incremental updating.
+
+ 
