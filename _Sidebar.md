@@ -5,7 +5,8 @@
 - [Introduction](https://github.com/swissfintechinnovations/ca-payment/wiki/Introduction)
 - [Overview](https://github.com/swissfintechinnovations/ca-payment/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases)
- - [Gugus](https://github.com/swissfintechinnovations/ca-payment/wiki/plimplim)
+  - [XS2A](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases_XS2A)
+  - [Payments](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases_Payments)
 - [Workflows](https://github.com/swissfintechinnovations/ca-payment/wiki/Workflows)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
