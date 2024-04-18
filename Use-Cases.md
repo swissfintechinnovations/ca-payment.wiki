@@ -1,6 +1,4 @@
-# Intro
-
-## XS2A API use cases
+# XS2A API use cases
 
 The following section shows the use cases covered.
 
@@ -13,7 +11,7 @@ The following section shows the use cases covered.
 **Account Transactions**
 * Show transactions of one of my accounts
 
-## Payments API use cases
+# Payments API use cases
 
 The following section shows the basic use cases covered.
 
