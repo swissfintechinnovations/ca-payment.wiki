@@ -15,5 +15,5 @@ In terms of APIs, three already existing sources may be involved:
 
 * **openPK-API** for company pension accounts (2nd pillar)
 
-* **OpenWealth-API** for other customer assets such as shares, bonds, structured products
+* **CustodyServices-API** from OpenWealth for other customer assets such as shares, bonds, structured products
 
