@@ -1,18 +1,5 @@
 # XS2A API
 
-## Use Case Overview
-
-The following section shows the use cases covered.
-
-**My Accounts**
-* Show my accounts
-
-**Account Data**
-* Show account data (balance) of one of my accounts
-
-**Account Transactions**
-* Show transactions of one of my accounts
-
 ## Use Case Category - My Accounts
 
 ![UC1](https://github.com/swissfintechinnovations/ca-payment/blob/b9642930221a1e5271c5e8adb47f78f432fe12eb/XS2A-UC1.png)
