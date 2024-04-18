@@ -1,4 +1,4 @@
-# Use Case Category - Payment Submission
+# Use Case Category: Payment Submission
 
 ![UC1P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC1.png)
 
@@ -42,7 +42,7 @@
 
 (e.g. /iso20022/v1/payments where v1 is the major version 1 of the API)
 
-# Use Case Category - Statements
+# Use Case Category: Statements
 
 ![UC2P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC2.png)
 
@@ -62,7 +62,7 @@
 
 (e.g. /iso20022/v1/statements where v1 is the major version 1 of the API)
 
-# Use Case Category - Standing Orders
+# Use Case Category: Standing Orders
 
 ![UC3P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC3.png)
 
