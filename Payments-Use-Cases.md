@@ -1,27 +1,5 @@
 # Payment API
 
-## Use Case Overview
-
-The following section shows the basic use cases covered.
-
-**Payment Submission**
-
-* Submit payments
-
-* Show submitted payments incl. status
-
-* Delete submitted payments before execution
-
-**Payment Statements**
-
-* Show all entries booked to the account (e.g. balance information)
-
-**Standing Orders**
-
-* Submit standing orders
-
-* Show submitted standing orders incl. status 
-
 ## Use Case Category - Payment Submission
 
 ![UC1P](https://github.com/swissfintechinnovations/ca-payment/blob/c7672deab83a706274d9a3efe52d59f4a472a518/Payments-UC1.png)
