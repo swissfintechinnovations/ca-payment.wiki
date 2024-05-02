@@ -13,9 +13,9 @@
 
 ## FI API Paths
 
-* /accounts/v[x]
+* /v[x]/accounts
 
-(e.g. /accounts/v1 where v1 is the major version 1 of the API)
+(e.g. v1/accounts where v1 is the major version 1 of the API)
 
 # Use Case Category: Account Data (balance)
 
@@ -31,9 +31,9 @@
 
 ## FI API Paths
 
-* /accounts/v[x]/{accountId}/balance
+* v[x]/accounts/{accountId}/balance
 
-(e.g. /accounts/v1/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
+(e.g. v1/accounts/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
 
 # Use Case Category: Account Transactions
 
@@ -51,6 +51,6 @@
 
 ## FI API Paths
 
-* /accounts/v[x]/{accountId}/transactions
+* v[x]/accounts/{accountId}/transactions
 
-(e.g. /accounts/v1/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
+(e.g. v1/accounts/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
