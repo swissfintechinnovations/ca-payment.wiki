@@ -34,13 +34,13 @@
 
 ## FI API Paths
 
-* /iso20022/v[x]/payments
+* /v[x]/iso20022/payments
 
-* /payments/v[x]
+* /v[x]/payments
 
-* /single-payments/v[x]
+* /v[x]/single-payments
 
-(e.g. /iso20022/v1/payments where v1 is the major version 1 of the API)
+(e.g. /v1/iso20022/payments where v1 is the major version 1 of the API)
 
 # Use Case Category: Statements
 
@@ -58,9 +58,9 @@
 
 ## FI API Paths
 
-* /iso20022/v[x]/statements
+* /v[x]/iso20022/statements
 
-(e.g. /iso20022/v1/statements where v1 is the major version 1 of the API)
+(e.g. /v1/iso20022/statements where v1 is the major version 1 of the API)
 
 # Use Case Category: Standing Orders
 
@@ -82,9 +82,9 @@
 
 ## FI API Paths
 
-* /standing-orders/v[x]
+* /v[x]/standing-orders
 
-(e.g. /standing-orders/v1 where v1 is the major version 1 of the API)
+(e.g. /v1/standing-orders where v1 is the major version 1 of the API)
 
 # Advanced Use Cases
 
