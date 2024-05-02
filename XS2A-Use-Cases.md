@@ -33,7 +33,7 @@
 
 * /v[x]/accounts/{accountId}/balance
 
-(e.g. v1/accounts/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
+(e.g. /v1/accounts/5423/balance where v1 is the major version 1 of the API and 5423 the account ID)
 
 # Use Case Category: Account Transactions
 
@@ -51,6 +51,6 @@
 
 ## FI API Paths
 
-* v[x]/accounts/{accountId}/transactions
+* /v[x]/accounts/{accountId}/transactions
 
-(e.g. v1/accounts/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
+(e.g. /v1/accounts/5423/transactions where v1 is the major version 1 of the API and 5423 the account ID)
