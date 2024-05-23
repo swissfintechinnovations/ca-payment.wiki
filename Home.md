@@ -3,7 +3,7 @@
 
 ***
 
-Welcome to the ca-payment wiki! Please use the <b>menu to the right</b> to navigate through the available content.
+Welcome to the ca-payment wiki! This wiki holds specific information about the XS2A API (AIS) as well as about the Payment API (PIS). Please use the <b>menu to the right</b> to navigate through the available content.
 
 
 Important notice: The <b>Common Implementation Guidelines</b> links point to resources stored at an overarching wiki, so don't be confused when the menu to the right changes as soon as you klick one of the mentioned links. 
