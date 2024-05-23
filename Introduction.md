@@ -1,1 +1,0 @@
-This wiki holds specific information about the XS2A API (AIS) as well as about the Payment API (PIS).
