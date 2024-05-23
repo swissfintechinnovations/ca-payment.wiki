@@ -2,7 +2,6 @@
 - [Home](https://github.com/swissfintechinnovations/ca-payment/wiki)
 
 **API specific Information**
-- [Introduction](https://github.com/swissfintechinnovations/ca-payment/wiki/Introduction)
 - [Overview](https://github.com/swissfintechinnovations/ca-payment/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases)
   - [XS2A/AIS](https://github.com/swissfintechinnovations/ca-payment/wiki/XS2A-Use-Cases)
