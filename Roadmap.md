@@ -7,7 +7,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 _API Release Roadmap 2024_
 
-- v4.1.0 - 23. Feb 24 : implementation of non-breaking naming conventions and more detailed description of GET /balance endpoint 
+- v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of GET /balance endpoint 
 - v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
 - v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
