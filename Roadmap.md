@@ -7,7 +7,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 _API Release Roadmap 2024_
 
-- v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of GET /balance endpoint 
+- v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of 'GET /balance' endpoint 
 - v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
 - v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
@@ -15,7 +15,7 @@ _API Release Roadmap 2024_
 ### Release v4.1.0
 
 - implementation of non-breaking naming convention corrections [PR #96](https://github.com/swissfintechinnovations/ca-payment/issues/96)
-- amend/adapt description of GET /balance endpoint [PR #89](https://github.com/swissfintechinnovations/ca-payment/issues/89)
+- amend/adapt description of 'GET /balance' endpoint [PR #89](https://github.com/swissfintechinnovations/ca-payment/issues/89)
 
 
 ### Release v4.0.1 -- latest
