@@ -3,7 +3,8 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2024
-![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/a94bbf8a-9f42-427c-a1d9-0800246fad2b)
+![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c278d14b-5445-4866-9ab0-5830aa577c34)
+
 
 _API Release Roadmap 2024_
 
