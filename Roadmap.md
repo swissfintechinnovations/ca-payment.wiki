@@ -4,9 +4,6 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2024
 ![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/8be8914c-989b-4e02-9a59-8a2934c94428)
-
-
-
 _API Release Roadmap 2024_
 
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
@@ -40,8 +37,7 @@ This major version skips all versions until v4.0.0 for compatibility reasons wit
 --- 
 
 ## 2023
-
-![release_2023-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c9779406-0289-434e-94b8-09edaabd3ef7)
+![release_2023-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/ddd68095-a297-4c36-a91d-735f0b9d4eaa)
 _API Release Roadmap 2023_
 
 - v1.6.0 -  8. Dez 23 : regex exchange rate adjustment
@@ -95,8 +91,7 @@ No API Spec changes. This release introduces only structural and infrastructure 
 ---
 
 ## 2022
-
-![release_2022-release-roadmap drawio](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/c70da086-c50d-40ee-8e38-fc6165542f20)
+![release_2022-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/0f3184bc-4cf0-4073-ab05-a1c14e6b99b3)
 _API Release Roadmap 2022_
 
 - v1.2.1 - 28. Oct 22 : bugfix
