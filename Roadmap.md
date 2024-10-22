@@ -2,6 +2,12 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
+## 2025
+Placeholder
+_API Release Roadmap 2025_
+
+---
+
 ## 2024
 ![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/5ca2f84a-1d89-4db4-9cc3-508332d35dc8)
 _API Release Roadmap 2024_
