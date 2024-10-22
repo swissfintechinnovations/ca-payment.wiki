@@ -3,13 +3,13 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2025
-![release_2025-release-roadmap](https://github.com/user-attachments/assets/9df201dd-6d3b-4b64-9f15-1936b3e1dbd0)
+![release_2025-release-roadmap](https://github.com/user-attachments/assets/bb14b3c5-e4cd-4316-b91a-2cbf7d3e8621)
 _API Release Roadmap 2025_
 
 ---
 
 ## 2024
-![release_2024-release-roadmap](https://github.com/user-attachments/assets/f189a9a6-40e3-4d06-8b7c-e31caad689ad)
+![release_2024-release-roadmap](https://github.com/user-attachments/assets/5cdddf0b-f69a-4923-a552-af1b3c63f6b6)
 _API Release Roadmap 2024_
 
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
@@ -43,7 +43,7 @@ This major version skips all versions until v4.0.0 for compatibility reasons wit
 --- 
 
 ## 2023
-![release_2023-release-roadmap](https://github.com/user-attachments/assets/a91be8be-9442-4a46-8a4c-6a7ed7e8cad5)
+![release_2023-release-roadmap](https://github.com/user-attachments/assets/5c09b74f-b65a-48cf-9def-b431b34fee40)
 _API Release Roadmap 2023_
 
 - v1.6.0 -  8. Dez 23 : regex exchange rate adjustment
@@ -97,7 +97,7 @@ No API Spec changes. This release introduces only structural and infrastructure 
 ---
 
 ## 2022
-![release_2022-release-roadmap](https://github.com/user-attachments/assets/6fbfd10e-6601-40f5-9a13-3596866bb64f)
+![release_2022-release-roadmap](https://github.com/user-attachments/assets/e45a7c47-dcca-49a4-906f-aca2abc773aa)
 _API Release Roadmap 2022_
 
 - v1.2.1 - 28. Oct 22 : bugfix
