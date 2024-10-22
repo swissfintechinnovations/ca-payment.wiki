@@ -43,7 +43,7 @@ This major version skips all versions until v4.0.0 for compatibility reasons wit
 --- 
 
 ## 2023
-![release_2023-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/0ef8e49c-6c46-46f2-8ebe-fbafb6884931)
+![release_2023-release-roadmap](https://github.com/user-attachments/assets/a91be8be-9442-4a46-8a4c-6a7ed7e8cad5)
 _API Release Roadmap 2023_
 
 - v1.6.0 -  8. Dez 23 : regex exchange rate adjustment
@@ -97,7 +97,7 @@ No API Spec changes. This release introduces only structural and infrastructure 
 ---
 
 ## 2022
-![release_2022-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/0d9c6bb6-2f23-49e9-829f-aadca27da9c5)
+![release_2022-release-roadmap](https://github.com/user-attachments/assets/6fbfd10e-6601-40f5-9a13-3596866bb64f)
 _API Release Roadmap 2022_
 
 - v1.2.1 - 28. Oct 22 : bugfix
