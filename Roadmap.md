@@ -3,7 +3,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2025
-Placeholder
+![release_2025-release-roadmap](https://github.com/user-attachments/assets/0274cb4a-ce4b-492f-ac20-831249463afa)
 _API Release Roadmap 2025_
 
 ---
