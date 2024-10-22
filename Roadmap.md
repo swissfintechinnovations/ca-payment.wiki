@@ -3,13 +3,13 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2025
-![release_2025-release-roadmap](https://github.com/user-attachments/assets/0274cb4a-ce4b-492f-ac20-831249463afa)
+![release_2025-release-roadmap](https://github.com/user-attachments/assets/9df201dd-6d3b-4b64-9f15-1936b3e1dbd0)
 _API Release Roadmap 2025_
 
 ---
 
 ## 2024
-![release_2024-release-roadmap](https://github.com/swissfintechinnovations/ca-payment/assets/121558620/5ca2f84a-1d89-4db4-9cc3-508332d35dc8)
+![release_2024-release-roadmap](https://github.com/user-attachments/assets/f189a9a6-40e3-4d06-8b7c-e31caad689ad)
 _API Release Roadmap 2024_
 
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
