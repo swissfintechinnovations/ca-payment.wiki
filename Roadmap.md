@@ -27,7 +27,7 @@ _API Release Roadmap 2024_
 ### Release v4.1.0 -- latest
 
 - implementation of non-breaking naming convention corrections [PR #96](https://github.com/swissfintechinnovations/ca-payment/issues/96)
-- amend/adapt description of `GET /accounts/{accountId}/balance` endpoint [PR #89](https://github.com/swissfintechinnovations/ca-payment/issues/89)
+- amend/adapt description of `GET /accounts/{accountId}/balance` endpoint [PR #90](https://github.com/swissfintechinnovations/ca-payment/pull/90)
 
 
 ### Release v4.0.1
