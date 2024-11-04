@@ -12,9 +12,16 @@ _API Release Roadmap 2025_
 ![release_2024-release-roadmap](https://github.com/user-attachments/assets/416df858-b190-4d10-ac72-9f236da9dce3)
 _API Release Roadmap 2024_
 
+- v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
 - v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
 - v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
+
+
+### Release v4.1.1
+
+- string pattern corrections to comply with OpenAPI Specification definitions [PR #127](https://github.com/swissfintechinnovations/ca-payment/issues/127)
+- adapt description to be more detailed [PR #119](https://github.com/swissfintechinnovations/ca-payment/issues/119)
 
 
 ### Release v4.1.0 -- latest
