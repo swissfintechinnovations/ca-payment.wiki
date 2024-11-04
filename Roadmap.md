@@ -20,8 +20,8 @@ _API Release Roadmap 2024_
 
 ### Release v4.1.1
 
-- string pattern corrections to comply with OpenAPI Specification definitions [PR #127](https://github.com/swissfintechinnovations/ca-payment/issues/127)
-- adapt description to be more detailed [PR #119](https://github.com/swissfintechinnovations/ca-payment/issues/119)
+- string pattern corrections to comply with OpenAPI Specification definitions [PR #133](https://github.com/swissfintechinnovations/ca-payment/pull/133)
+- adapt description to be more detailed [PR #132](https://github.com/swissfintechinnovations/ca-payment/pull/132)
 
 
 ### Release v4.1.0 -- latest
