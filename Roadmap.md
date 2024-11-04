@@ -13,6 +13,7 @@ _API Release Roadmap 2025_
 _API Release Roadmap 2024_
 
 ***
+---
 
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
