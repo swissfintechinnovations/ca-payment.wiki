@@ -11,6 +11,7 @@ _API Release Roadmap 2025_
 ## 2024
 ![release_2024-release-roadmap](https://github.com/user-attachments/assets/149b09aa-486b-4c39-a108-f2285dd82b96)
 _API Release Roadmap 2024_
+
 ***
 
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
