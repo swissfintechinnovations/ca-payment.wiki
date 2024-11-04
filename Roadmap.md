@@ -3,13 +3,14 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2025
-![release_2025-release-roadmap](https://github.com/user-attachments/assets/63ba3f07-24bc-4d17-85d7-e00b1b03663d)
+![release_2025-release-roadmap](https://github.com/user-attachments/assets/de020fa5-716e-48b2-a9ae-502cfe14a09f)
 _API Release Roadmap 2025_
 
 ---
 
 ## 2024
 ![release_2024-release-roadmap](https://github.com/user-attachments/assets/149b09aa-486b-4c39-a108-f2285dd82b96)
+_API Release Roadmap 2024_
 
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
