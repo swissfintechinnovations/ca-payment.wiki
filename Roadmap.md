@@ -12,6 +12,8 @@ _API Release Roadmap 2025_
 ![release_2024-release-roadmap](https://github.com/user-attachments/assets/149b09aa-486b-4c39-a108-f2285dd82b96)
 _API Release Roadmap 2024_
 
+***
+
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
 - v4.0.1 - 23. Feb 24 : minor correction of status code 204 definition 
