@@ -9,8 +9,7 @@ _API Release Roadmap 2025_
 ---
 
 ## 2024
-![release_2024-release-roadmap](https://github.com/user-attachments/assets/416df858-b190-4d10-ac72-9f236da9dce3)
-_API Release Roadmap 2024_
+![release_2024-release-roadmap](https://github.com/user-attachments/assets/149b09aa-486b-4c39-a108-f2285dd82b96)
 
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
