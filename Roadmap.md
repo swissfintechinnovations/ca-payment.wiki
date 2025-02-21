@@ -11,7 +11,9 @@ _API Release Roadmap 2025_
 
 ### Release v5.0.0
 
-- AIS - accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
+AIS
+- accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
+- designation set to mandatory [PR #106](https://github.com/swissfintechinnovations/ca-payment/pull/106)
 
 
 ---
