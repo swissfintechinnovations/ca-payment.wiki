@@ -6,6 +6,14 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![release_2025-release-roadmap](https://github.com/user-attachments/assets/de020fa5-716e-48b2-a9ae-502cfe14a09f)
 _API Release Roadmap 2025_
 
+- v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
+
+
+### Release v5.0.0
+
+- string pattern corrections to comply with OpenAPI Specification definitions [PR #133](https://github.com/swissfintechinnovations/ca-payment/pull/133)
+
+
 ---
 
 ## 2024
