@@ -9,7 +9,7 @@ _API Release Roadmap 2025_
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
 
-### Release v5.0.0
+### Release v5.0.0 -- latest
 
 This major version covers all features to further improve the existing account and payment APIs and also covers enhancements out of the latest SPS version. 
 
@@ -43,7 +43,7 @@ _API Release Roadmap 2024_
 - v4.0.0 - 23. Feb 24 : covers all required changes to support first version of multibanking and ensures version aligment with SIX bLink
 
 
-### Release v4.1.1 -- latest
+### Release v4.1.1
 
 - string pattern corrections to comply with OpenAPI Specification definitions [PR #133](https://github.com/swissfintechinnovations/ca-payment/pull/133)
 - adapt description to be more detailed [PR #132](https://github.com/swissfintechinnovations/ca-payment/pull/132)
