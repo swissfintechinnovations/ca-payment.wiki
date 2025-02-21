@@ -15,20 +15,23 @@ Changes on the AIS side
 - accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
 - designation set to mandatory [PR #106](https://github.com/swissfintechinnovations/ca-payment/pull/106)
 - transcationId replaced with entryId [PR #107](https://github.com/swissfintechinnovations/ca-payment/pull/107)
-- Iso20022ReportReference object adaptations [PR #116](https://github.com/swissfintechinnovations/ca-payment/pull/116)(https://github.com/swissfintechinnovations/ca-payment/commit/20ab41fb6b8ac507ab8d118b94ee2c492cc28a22)
+- Iso20022ReportReference object adaptations [PR #116](https://github.com/swissfintechinnovations/ca-payment/pull/116)
 - enhance transactions with booking state [PR #130](https://github.com/swissfintechinnovations/ca-payment/pull/130)
+- add endpoints for camt052 reports and camt054 notifications [PR #131](https://github.com/swissfintechinnovations/ca-payment/pull/131)
 - enhance request of transactions in json with date ranges [PR #134](https://github.com/swissfintechinnovations/ca-payment/pull/134)
 - PaymentRemittanceInformation correction [PR #142](https://github.com/swissfintechinnovations/ca-payment/pull/142)
+- Enhancement of several attributes from SPS [PR #144](https://github.com/swissfintechinnovations/ca-payment/pull/144)
 
 Changes on the PSS side
 - move submissionID from header to body [PR #135](https://github.com/swissfintechinnovations/ca-payment/pull/135)
+- add "X-PSU-Accept-Lang" header [PR #136](https://github.com/swissfintechinnovations/ca-payment/pull/136)
+- Adjustments to SPS 2025 Implementation Guidelines [PR #143](https://github.com/swissfintechinnovations/ca-payment/pull/143)
 
 Changes on AIS and PSS side
 - CommonErrorResponse object adaptation [PR #117](https://github.com/swissfintechinnovations/ca-payment/pull/117)
 - content-type correction [PR #118](https://github.com/swissfintechinnovations/ca-payment/pull/118)
 - change content type to utf 8 [PR #123](https://github.com/swissfintechinnovations/ca-payment/pull/123)
 - refactor pagination [PR #125](https://github.com/swissfintechinnovations/ca-payment/pull/125)
-
 
 
 ---
