@@ -11,27 +11,24 @@ _API Release Roadmap 2025_
 
 ### Release v5.0.0
 
-Changes on the **AIS (accountAPI)** side:
-- accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
-- designation set to mandatory [PR #106](https://github.com/swissfintechinnovations/ca-payment/pull/106)
-- transcationId replaced with entryId [PR #107](https://github.com/swissfintechinnovations/ca-payment/pull/107)
-- Iso20022ReportReference object adaptations [PR #116](https://github.com/swissfintechinnovations/ca-payment/pull/116)
-- enhance transactions with booking state [PR #130](https://github.com/swissfintechinnovations/ca-payment/pull/130)
-- add endpoints for camt052 reports and camt054 notifications [PR #131](https://github.com/swissfintechinnovations/ca-payment/pull/131)
-- enhance request of transactions in json with date ranges [PR #134](https://github.com/swissfintechinnovations/ca-payment/pull/134)
-- PaymentRemittanceInformation correction [PR #142](https://github.com/swissfintechinnovations/ca-payment/pull/142)
-- Enhancement of several attributes from SPS [PR #144](https://github.com/swissfintechinnovations/ca-payment/pull/144)
+This major version covers all features to further improve the existing account and payment APIs and also covers enhancements out of the latest SPS version. 
 
-Changes on the **PSS (payment API)** side:
-- move submissionID from header to body [PR #135](https://github.com/swissfintechinnovations/ca-payment/pull/135)
-- add "X-PSU-Accept-Lang" header [PR #136](https://github.com/swissfintechinnovations/ca-payment/pull/136)
-- Adjustments to SPS 2025 Implementation Guidelines [PR #143](https://github.com/swissfintechinnovations/ca-payment/pull/143)
-
-Changes on **both (AIS and PSS)** sides:
-- CommonErrorResponse object adaptation [PR #117](https://github.com/swissfintechinnovations/ca-payment/pull/117)
-- content-type correction [PR #118](https://github.com/swissfintechinnovations/ca-payment/pull/118)
-- change content type to utf 8 [PR #123](https://github.com/swissfintechinnovations/ca-payment/pull/123)
-- refactor pagination [PR #125](https://github.com/swissfintechinnovations/ca-payment/pull/125)
+- AIS (accountAPI) - accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
+- AIS (accountAPI) - designation set to mandatory [PR #106](https://github.com/swissfintechinnovations/ca-payment/pull/106)
+- AIS (accountAPI) - transcationId replaced with entryId [PR #107](https://github.com/swissfintechinnovations/ca-payment/pull/107)
+- AIS (accountAPI) - Iso20022ReportReference object adaptations [PR #116](https://github.com/swissfintechinnovations/ca-payment/pull/116)
+- AIS (accountAPI) - enhance transactions with booking state [PR #130](https://github.com/swissfintechinnovations/ca-payment/pull/130)
+- AIS (accountAPI) - add endpoints for camt052 reports and camt054 notifications [PR #131](https://github.com/swissfintechinnovations/ca-payment/pull/131)
+- AIS (accountAPI) - enhance request of transactions in json with date ranges [PR #134](https://github.com/swissfintechinnovations/ca-payment/pull/134)
+- AIS (accountAPI) - PaymentRemittanceInformation correction [PR #142](https://github.com/swissfintechinnovations/ca-payment/pull/142)
+- AIS (accountAPI) - Enhancement of several attributes from SPS [PR #144](https://github.com/swissfintechinnovations/ca-payment/pull/144)
+- PSS (paymentAPI) - move submissionID from header to body [PR #135](https://github.com/swissfintechinnovations/ca-payment/pull/135)
+- PSS (paymentAPI) - add "X-PSU-Accept-Lang" header [PR #136](https://github.com/swissfintechinnovations/ca-payment/pull/136)
+- PSS (paymentAPI) - Adjustments to SPS 2025 Implementation Guidelines [PR #143](https://github.com/swissfintechinnovations/ca-payment/pull/143)
+- AIS/PSS (accountAPI/paymentAPI) - CommonErrorResponse object adaptation [PR #117](https://github.com/swissfintechinnovations/ca-payment/pull/117)
+- AIS/PSS (accountAPI/paymentAPI) - content-type correction [PR #118](https://github.com/swissfintechinnovations/ca-payment/pull/118)
+- AIS/PSS (accountAPI/paymentAPI) - change content type to utf 8 [PR #123](https://github.com/swissfintechinnovations/ca-payment/pull/123)
+- AIS/PSS (accountAPI/paymentAPI) - refactor pagination [PR #125](https://github.com/swissfintechinnovations/ca-payment/pull/125)
 
 
 ---
