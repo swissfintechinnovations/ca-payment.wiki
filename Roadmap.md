@@ -11,7 +11,7 @@ _API Release Roadmap 2025_
 
 ### Release v5.0.0
 
-- string pattern corrections to comply with OpenAPI Specification definitions [PR #133](https://github.com/swissfintechinnovations/ca-payment/pull/133)
+- AIS - accountTypeCode set to mandatory [PR #105](https://github.com/swissfintechinnovations/ca-payment/pull/105)
 
 
 ---
