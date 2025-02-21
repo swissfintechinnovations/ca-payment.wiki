@@ -4,6 +4,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2025
 ![release_2025-release-roadmap](https://github.com/user-attachments/assets/de8d877d-f32e-4837-bcc5-c916143ebf6e)
+_API Release Roadmap 2025_
 
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
