@@ -27,7 +27,6 @@ This major version covers all features to further improve the existing account a
 - PSS (paymentAPI) - Adjustments to SPS 2025 Implementation Guidelines [PR #143](https://github.com/swissfintechinnovations/ca-payment/pull/143)
 - AIS/PSS (accountAPI/paymentAPI) - CommonErrorResponse object adaptation [PR #117](https://github.com/swissfintechinnovations/ca-payment/pull/117)
 - AIS/PSS (accountAPI/paymentAPI) - content-type correction [PR #118](https://github.com/swissfintechinnovations/ca-payment/pull/118)
-- AIS/PSS (accountAPI/paymentAPI) - change content type to utf 8 [PR #123](https://github.com/swissfintechinnovations/ca-payment/pull/123)
 - AIS/PSS (accountAPI/paymentAPI) - refactor pagination [PR #125](https://github.com/swissfintechinnovations/ca-payment/pull/125)
 
 
