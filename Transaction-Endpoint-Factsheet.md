@@ -58,21 +58,31 @@ Use the `entryStatus` query parameter to filter the type of transactions:
 
 ## Pagination Support
 
-The endpoint supports cursor-based pagination for handling large result sets.
+The endpoint supports cursor-based pagination to handle large result sets efficiently.
 
-- Results are sorted by `bookingDate` descending, then `entryId` descending.
-- If pagination is required, the server includes a base64-encoded, opaque cursor in the `X-Next-Cursor` header.
-- This cursor identifies a specific position in the sorted result set and is internally derived from this key combination.
-- Clients must pass this value unchanged in the `cursor` parameter of the next request to retrieve subsequent pages.
+Entries must be returned in a stable and deterministic order, both across and within pages.
+The primary sorting criterion must be bookingDate in descending order.
+Additional sorting logic is provider-specific, but must ensure consistency and reliability for pagination.
+
+Pagination is controlled using an opaque cursor returned in the X-Next-Cursor response header.
+The cursor identifies a specific position in the sorted result set and is derived from internal sorting keys.
+Its format is internal to the provider and may vary. Clients must not interpret, generate, or modify the cursor, and must pass it unchanged in the cursor parameter of the next request.
+
+Cursors remain valid as long as the underlying result set is unchanged.
+While typically stable for finalized booking days, cursors may become invalid in intraday queries due to ongoing changes.
+If a cursor is no longer valid, clients must restart pagination from the beginning by omitting the cursor parameter.
 
 ### Query Parameters
 
-- `limit` *(optional)*: Maximum number of entries to return
-- `cursor` *(optional)*: Opaque token to continue pagination
+- `limit` *(optional)*: Maximum number of entries to return.
+The provider must not return more than the specified limit, but may return fewer.
+The actual number of items returned can vary between pages.
+
+- `cursor` *(optional)*: Opaque token returned by the server to continue pagination.
 
 ### Response Header
 
-- `X-Next-Cursor`: If present, more results are available. Pass its value in the next request’s `cursor` parameter.
+- `X-Next-Cursor`: If present, more results are available. Pass its value unchanged in the next request’s `cursor` parameter.
 
 If not present, the full result set has been returned.
 
