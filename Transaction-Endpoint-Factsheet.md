@@ -86,8 +86,6 @@ The actual number of items returned can vary between pages.
 
 If not present, the full result set has been returned.
 
-All providers must implement the same sorting logic to ensure consistent behavior and cross-bank interoperability.
-
 ---
 
 ## Response Codes
