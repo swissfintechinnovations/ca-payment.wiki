@@ -74,9 +74,8 @@ Pagination is controlled using an opaque cursor returned in the X-Next-Cursor re
 The cursor identifies a specific position in the sorted result set and is derived from internal sorting keys.
 Its format is internal to the provider and may vary. Clients must not interpret, generate, or modify the cursor, and must pass it unchanged in the cursor parameter of the next request.
 
-Cursors remain valid as long as the underlying result set is unchanged.
-While typically stable for finalized booking days, cursors may become invalid in intraday queries due to ongoing changes.
-If a cursor is no longer valid, clients must restart pagination from the beginning by omitting the cursor parameter.
+Cursors remain valid long enough for clients to retrieve a full transaction history or current-day data across multiple paginated requests, even while new transactions are being booked. However, cursors may expire after a defined period of inactivity (e.g., 30 minutes) or due to system changes.
+If a cursor is no longer valid, clients must restart pagination by omitting the cursor parameter.
 
 ### Query Parameters
 
