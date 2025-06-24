@@ -12,9 +12,9 @@ _API Release Roadmap 2025_
 
 ### Release v5.1.0
 
-- AIS (accountAPI) - Correction of pagination handling in GET /accounts/{accountId}/transactions endpoint [PR #158](https://github.com/swissfintechinnovations/ca-payment/pull/158)
-- AIS (accountAPI) - Correction of the BalanceCurrencyAmount schema so that negative values are also supported [PR #160](https://github.com/swissfintechinnovations/ca-payment/issues/160)
-- AIS (accountAPI) - Clarification of the description of the GET /iso20022/statements endpoint and the two attributes entryID and transactionId [PR #162](https://github.com/swissfintechinnovations/ca-payment/issues/162)
+- AIS (accountAPI) - Correction of pagination handling in GET /accounts/{accountId}/transactions endpoint [PR #159](https://github.com/swissfintechinnovations/ca-payment/pull/159)
+- AIS (accountAPI) - Correction of the BalanceCurrencyAmount schema so that negative values are also supported [PR #161](https://github.com/swissfintechinnovations/ca-payment/issues/161)
+- AIS (accountAPI) - Clarification of the description of the GET /iso20022/statements endpoint and the two attributes entryID and transactionId [PR #163](https://github.com/swissfintechinnovations/ca-payment/issues/163)
 
 
 ### Release v5.0.0 -- latest
