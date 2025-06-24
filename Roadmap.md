@@ -6,7 +6,15 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![release_2025-release-roadmap](https://github.com/user-attachments/assets/de8d877d-f32e-4837-bcc5-c916143ebf6e)
 _API Release Roadmap 2025_
 
+- v5.1.0 - 24. Jun 25 : covers all required and discussed changes for the next major version (for more details see below)
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
+
+
+### Release v5.1.0
+
+- AIS (accountAPI) - Correction of pagination handling in GET /accounts/{accountId}/transactions endpoint [PR #158](https://github.com/swissfintechinnovations/ca-payment/pull/158)
+- AIS (accountAPI) - Correction of the BalanceCurrencyAmount schema so that negative values are also supported [PR #160](https://github.com/swissfintechinnovations/ca-payment/issues/160)
+- AIS (accountAPI) - Clarification of the description of the GET /iso20022/statements endpoint and the two attributes entryID and transactionId [PR #107] (https://github.com/swissfintechinnovations/ca-payment/pull/107)
 
 
 ### Release v5.0.0 -- latest
