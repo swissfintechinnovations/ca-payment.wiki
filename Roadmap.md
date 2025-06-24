@@ -3,7 +3,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## 2025
-![release_2025-release-roadmap](https://github.com/user-attachments/assets/97549e2b-6da4-4552-9531-cfa6d3450f4d)
+![release_2025-release-roadmap](https://github.com/user-attachments/assets/b3b785b1-056a-4847-94c8-83095728d4c3)
 _API Release Roadmap 2025_
 
 - v5.1.0 - 24. Jun 25 : necessary corrections supporting introduction of v5 supporting the multibanking use case (for more details see below)
