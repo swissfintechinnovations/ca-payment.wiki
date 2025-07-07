@@ -3,7 +3,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## API Release Roadmap AIS/PSS
-![image](https://github.com/user-attachments/assets/7fc8c46c-aa7b-41c6-b5ba-d8fe4659b236)
+![image](https://github.com/user-attachments/assets/21c2b981-e2c5-4c6d-893a-5a22147d418f)
 
 
 ---
