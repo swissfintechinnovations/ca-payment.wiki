@@ -2,7 +2,6 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
----
 config:
   logLevel: 'debug'
   theme: 'forest'
