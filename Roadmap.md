@@ -2,6 +2,21 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
+---
+config:
+  logLevel: 'debug'
+  theme: 'forest'
+---
+    timeline
+        title History of Social Media Platform
+          2002 : LinkedIn
+          2004 : Facebook : Google
+          2005 : YouTube
+          2006 : Twitter
+          2007 : Tumblr
+          2008 : Instagram
+          2010 : Pinterest
+
 ## 2025
 ![release_2025-release-roadmap](https://github.com/user-attachments/assets/b3b785b1-056a-4847-94c8-83095728d4c3)
 _API Release Roadmap 2025_
