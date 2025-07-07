@@ -5,9 +5,11 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ## API Release Roadmap AIS/PSS
 ![image](https://github.com/user-attachments/assets/7fc8c46c-aa7b-41c6-b5ba-d8fe4659b236)
 
+
 ---
 
 ## 2025
+
 
 - v5.1.0 - 24. Jun 25 : necessary corrections supporting introduction of v5 supporting the multibanking use case (for more details see below)
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
@@ -40,12 +42,10 @@ This major version covers all features to further improve the existing account a
 - AIS/PSS (accountAPI/paymentAPI) - content-type correction [PR #118](https://github.com/swissfintechinnovations/ca-payment/pull/118)
 - AIS/PSS (accountAPI/paymentAPI) - refactor pagination [PR #125](https://github.com/swissfintechinnovations/ca-payment/pull/125)
 
-
 ---
 
 ## 2024
-![release_2024-release-roadmap](https://github.com/user-attachments/assets/149b09aa-486b-4c39-a108-f2285dd82b96)
-_API Release Roadmap 2024_
+
 
 - v4.1.1 - 4. Nov 24 : string pattern correction and description adjustment
 - v4.1.0 - 21. Jun 24 : implementation of non-breaking naming conventions and more detailed description of `GET /accounts/{accountId}/balance` endpoint 
@@ -85,8 +85,6 @@ This major version skips all versions until v4.0.0 for compatibility reasons wit
 --- 
 
 ## 2023
-![release_2023-release-roadmap](https://github.com/user-attachments/assets/4446fc95-7eaa-401c-a40d-903af3c2668a)
-_API Release Roadmap 2023_
 
 - v1.6.0 -  8. Dez 23 : regex exchange rate adjustment
 - v1.5.2 - 21. Jul 23 : bugfix response code examples
@@ -139,8 +137,6 @@ No API Spec changes. This release introduces only structural and infrastructure 
 ---
 
 ## 2022
-![release_2022-release-roadmap](https://github.com/user-attachments/assets/b47c8bc7-d0b4-4b6d-bf97-d9ff0bf2b306)
-_API Release Roadmap 2022_
 
 - v1.2.1 - 28. Oct 22 : bugfix
 - v1.2.0 - 29. Jul 22 : minor release
