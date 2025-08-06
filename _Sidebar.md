@@ -8,7 +8,6 @@
      - [Factsheet Transaction Endpoint](https://github.com/swissfintechinnovations/ca-payment/wiki/Transaction-Endpoint-Factsheet)
   - [Payments/PIS](https://github.com/swissfintechinnovations/ca-payment/wiki/Payments-Use-Cases)
 - [Retail Multibanking](https://github.com/swissfintechinnovations/ca-payment/wiki/Retail-Multibanking-Use-Cases)
-- [Workflows](https://github.com/swissfintechinnovations/ca-payment/wiki/Workflows)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
 
 **Version Management**
