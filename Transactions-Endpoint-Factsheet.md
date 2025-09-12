@@ -1,6 +1,6 @@
 ## Purpose
 
-This factsheet should provide additional information for handling and understanding the GET /accounts/{accountId}/transactions endpoint.
+This factsheet should provide additional information for handling and understanding the GET /accounts/{accountId}/transactions endpoint in the [Account API](https://editor-next.swagger.io/?url=https://raw.githubusercontent.com/swissfintechinnovations/ca-payment/main/accountAPI.yaml).
 
 <img width="1198" height="353" alt="image" src="https://github.com/user-attachments/assets/536e75c9-03f6-45e2-a670-33d766a68e2c" />
 
