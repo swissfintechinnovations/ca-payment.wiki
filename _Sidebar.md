@@ -5,7 +5,7 @@
 - [Overview](https://github.com/swissfintechinnovations/ca-payment/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-payment/wiki/Use-Cases)
   - [XS2A/AIS](https://github.com/swissfintechinnovations/ca-payment/wiki/XS2A-Use-Cases)
-     - [Factsheet Transaction Endpoint](https://github.com/swissfintechinnovations/ca-payment/wiki/Transactions-Endpoint-Factsheet)
+     - [Factsheet Transactions Endpoint](https://github.com/swissfintechinnovations/ca-payment/wiki/Transactions-Endpoint-Factsheet)
   - [Payments/PIS](https://github.com/swissfintechinnovations/ca-payment/wiki/Payments-Use-Cases)
 - [Retail Multibanking](https://github.com/swissfintechinnovations/ca-payment/wiki/Retail-Multibanking-Use-Cases)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-payment/wiki/Swagger-Editor)
