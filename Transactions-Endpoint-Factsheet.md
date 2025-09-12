@@ -41,20 +41,6 @@ The `dateFrom` and `dateTo` parameters control the date range for returned trans
 > These dates are technically treated as non-booking days and will be completed on the next regular working day.
 ---
 
-## Entry Status Filtering
-
-Use the `entryStatus` query parameter to filter the type of transactions:
-
-- `booked`: Only finalized bookings (`BOOK` in ISO20022)
-- `pending`: Only in-process or unconfirmed entries (`PDNG` in ISO 20022, typically intraday)
-- `both`: All available entries (default behavior if omitted)
-
-> **Note:** The `entryStatus` values follow ISO 20022 definitions:
-> - `BOOK` (Booked): The transaction has been fully processed and posted to the account. While this typically applies to finalized booking days, it may also occur on current (non-finalized) days depending on the bank's processing logic.
-> - `PDNG` (Pending): The transaction is not yet fully processed or confirmed. Pending entries can only occur on booking days that are not yet finalized.
-
----
-
 ## Pagination Support
 
 The endpoint supports cursor-based pagination to handle large result sets efficiently.
