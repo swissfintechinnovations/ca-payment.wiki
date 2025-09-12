@@ -2,6 +2,8 @@
 
 This factsheet should provide additional information for handling and understanding the GET /accounts/{accountId}/transactions endpoint.
 
+<img width="1198" height="353" alt="image" src="https://github.com/user-attachments/assets/536e75c9-03f6-45e2-a670-33d766a68e2c" />
+
 ---
 
 ## Functional Overview
