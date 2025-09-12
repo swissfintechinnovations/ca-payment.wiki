@@ -14,13 +14,6 @@ The API returns a single `AccountTransactionReport` object containing:
 - Account identifiers
 - Optional links to related account or balance resources
 
-
-> [!WARNING]  
-> ### Transaction Details
->
-> Transaction details are defined as optional in the schema, as they are not applicable to every transaction type.  
-> However, all available information **must be delivered** if present for a given transaction.
-
 The endpoint supports both **finalized** and **intraday** use cases, depending on the query parameters provided.
 
 ---
@@ -69,14 +62,3 @@ The actual number of items returned can vary between pages.
 - `X-Next-Cursor`: If present, more results are available. Pass its value unchanged in the next request’s `cursor` parameter.
 
 If not present, the full result set has been returned.
-
----
-
-## Response Codes
-
-| Code | Meaning                                                                 |
-|------|-------------------------------------------------------------------------|
-| 200  | Success. Transaction data returned (can be empty).                      |
-| 202  | Booking day not completed. Try again later.                             |
-| 204  | No data exists or will be available for the requested range.            |
-| 400–503 | Standard error codes (see OpenAPI definition).                        |
