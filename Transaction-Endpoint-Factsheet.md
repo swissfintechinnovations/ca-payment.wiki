@@ -1,15 +1,6 @@
 ## Purpose
 
-This endpoint allows clients to retrieve transaction data for a specific account.
-
-It supports the following capabilities:
-
-- Access to finalized end-of-day bookings (camt.053 report logic)
-- Retrieval of intraday (in-process) transaction activity (camt.052 logic)
-- Filtering by date and booking status
-- Pagination for handling large result sets
-
-The design follows the principles of the SPS Implementation Guidelines for Cash Management.
+This factsheet should provide additional information for handling and understanding the GET /accounts/{accountId}/transactions endpoint.
 
 ---
 
