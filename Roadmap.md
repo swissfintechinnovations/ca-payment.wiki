@@ -3,7 +3,27 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 ## API Release Roadmap AIS/PSS
-![image](https://github.com/user-attachments/assets/21c2b981-e2c5-4c6d-893a-5a22147d418f)
+```mermaid
+timeline
+   v1
+       : v1.2.0
+       : v1.2.1 (28.10.22)
+       : v1.3.0 (9.2.23)
+       : v1.4.0 (27.3.23)
+       : v1.5.0 (30.6.23)
+       : v1.5.2 (21.7.23)
+       : v1.6.0 (8.12.23)
+   v4
+       : v4.0.0 (23.2.24)
+       : v4.0.1 (23.2.24)
+       : v4.1.0 (21.6.24)
+       : v4.1.1 (4.11.24)
+   v5
+       : v5.0.0 (21.2.25)
+       : v5.1.0 (24.6.25)
+   v6
+       : v6.0.0 (9.12.25)
+```
 
 ---
 
