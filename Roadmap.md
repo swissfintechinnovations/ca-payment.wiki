@@ -13,6 +13,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - v5.1.0 - 24. Jun 25 : necessary corrections supporting introduction of v5 supporting the multibanking use case (for more details see below)
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
+
 ### Release v6.0.0
 
 - AIS (accountAPI) - Update descriptions with behavior for empty results in list endpoints (issue #176) [#177](https://github.com/swissfintechinnovations/ca-payment/pull/177)
@@ -20,6 +21,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - AIS (accountAPI) - Alignment with SPS (issue #172) [#178](https://github.com/swissfintechinnovations/ca-payment/pull/178)
 - PSS (paymentAPI) - SinglepaymentSubmissionRequest correction (issue #169) [#170](https://github.com/swissfintechinnovations/ca-payment/pull/170)
 - AIS/PSS (accountAPI/paymentAPI) - add operationId (issue #167) [#168](https://github.com/swissfintechinnovations/ca-payment/pull/168)
+
 
 ### Release v5.1.0 -- latest
 
