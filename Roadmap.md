@@ -14,6 +14,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
 ### Release v6.0.0 -- latest
+
 - AIS (accountAPI) - Update descriptions with behavior for empty results in list endpoints (issue #176) [#177](https://github.com/swissfintechinnovations/ca-payment/pull/177)
 - AIS (accountAPI) - adaptation of AccountTransactionStructuredAddress object (issue #166) [PR #174](https://github.com/swissfintechinnovations/ca-payment/pull/174)
 - AIS (accountAPI) - Alignment with SPS (issue #172) [#178](https://github.com/swissfintechinnovations/ca-payment/pull/178)
