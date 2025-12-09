@@ -1,21 +1,26 @@
-Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infrastructure automations for API versioning releases rely on the structre of this page and its name. For more details see [SFTI GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions).
+Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infrastructure automations for API versioning releases rely on the structure of this page and its name. For more details see [SFTI GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions).
 
 ---
 
 ## API Release Roadmap AIS/PSS
 ![image](https://github.com/user-attachments/assets/21c2b981-e2c5-4c6d-893a-5a22147d418f)
 
-
 ---
 
 ## 2025
 
-
+- v6.0.0 - 09. Dec 25 : covers all required and discussed changes for the next major version in 2026 (for more details see below)
 - v5.1.0 - 24. Jun 25 : necessary corrections supporting introduction of v5 supporting the multibanking use case (for more details see below)
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
+### Release v6.0.0 -- latest
+- AIS (accountAPI) - Update descriptions with behavior for empty results in list endpoints (issue #176) [#177](https://github.com/swissfintechinnovations/ca-payment/pull/177)
+- AIS (accountAPI) - adaptation of AccountTransactionStructuredAddress object (issue #166) [PR #174](https://github.com/swissfintechinnovations/ca-payment/pull/174)
+- AIS (accountAPI) - Alignment with SPS (issue #172) [#178](https://github.com/swissfintechinnovations/ca-payment/pull/178)
+- PSS (paymentAPI) - SinglepaymentSubmissionRequest correction (issue #169) [#170](https://github.com/swissfintechinnovations/ca-payment/pull/170)
+- AIS/PSS (accountAPI/paymentAPI) - add operationId (issue #167) [#168](https://github.com/swissfintechinnovations/ca-payment/pull/168)
 
-### Release v5.1.0 -- latest
+### Release v5.1.0
 
 - AIS (accountAPI) - Correction of pagination handling in GET /accounts/{accountId}/transactions endpoint [PR #159](https://github.com/swissfintechinnovations/ca-payment/pull/159)
 - AIS (accountAPI) - Correction of the BalanceCurrencyAmount schema so that negative values are also supported [PR #161](https://github.com/swissfintechinnovations/ca-payment/issues/161)
