@@ -1,4 +1,3 @@
-# Attribute Mapping Table from Swiss Payment Standard to SFTI APIs
 This wiki page provides a downloadable mapping table that documents the attribute mapping between the Swiss Payment Standard (SPS) Guidelines for Cash Management, Credit Transfers and Customer Payment Status Reports and the corresponding attributes in the SFTI Account API and the SFTI Payment API.
 
 ## Purpose
