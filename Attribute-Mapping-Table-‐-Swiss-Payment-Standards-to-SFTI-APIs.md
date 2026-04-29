@@ -15,3 +15,8 @@ Typical use cases include:
 
 ## Download
 [Mapping Tables - Account & Payment APIs.zip](https://github.com/user-attachments/files/25760632/Mapping.Tables.-.Account.Payment.APIs.zip)
+
+
+> [!WARNING]
+**Validation status**
+The mapping table for Cash Management has been reviewed and validated by the community. The mapping tables for Credit Transfer and Customer Payment Status Report are still under review and have not yet been finally validated. Feedback from the community is welcome.
