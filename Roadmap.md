@@ -36,6 +36,8 @@ timeline
 
 ### Release v6.0.0 -- latest
 
+This major version covers all features to further improve the existing account and payment APIs and also covers enhancements out of the latest SPS version.
+
 - AIS (accountAPI) - Update descriptions with behavior for empty results in list endpoints (issue #176) [#177](https://github.com/swissfintechinnovations/ca-payment/pull/177)
 - AIS (accountAPI) - adaptation of AccountTransactionStructuredAddress object (issue #166) [PR #174](https://github.com/swissfintechinnovations/ca-payment/pull/174)
 - AIS (accountAPI) - Alignment with SPS (issue #172) [#178](https://github.com/swissfintechinnovations/ca-payment/pull/178)
