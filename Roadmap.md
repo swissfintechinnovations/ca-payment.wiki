@@ -23,7 +23,35 @@ timeline
        : v5.1.0 (24.6.25)
    v6
        : v6.0.0 (9.12.25)
+   v7
+       : v7.0.0 (14.12.26)
 ```
+
+---
+
+## 2026
+
+- v7.0.0 - 14. Dec 26 : covers all required and discussed changes for the next major version in 2027 (for more details see below)
+
+
+### Release v7.0.0 -- latest
+
+This major version aligns the account and payment APIs with SPS 2026 and the bLink API specification and introduces the Notification API for AIS and PSS.
+
+- AIS (accountAPI) - Remove response body for HTTP 202 on balance and transactions endpoints (issue #197) [#205](https://github.com/swissfintechinnovations/ca-payment/pull/205)
+- AIS (accountAPI) - Alignment of remittanceInformation with SPS 2026 (issue #180) [#201](https://github.com/swissfintechinnovations/ca-payment/pull/201)
+- PSS (paymentAPI) - Status alignment with SPS status report (issue #173) [#188](https://github.com/swissfintechinnovations/ca-payment/pull/188)/[#196](https://github.com/swissfintechinnovations/ca-payment/pull/196)
+- PSS (paymentAPI) - Alignment with SPS and SFTI mapping table (issue #199) [#203](https://github.com/swissfintechinnovations/ca-payment/pull/203)
+- PSS (paymentAPI) - Remove Location header and make submissionId mandatory (issue #204) [#208](https://github.com/swissfintechinnovations/ca-payment/pull/208)
+- AIS/PSS (accountAPI/paymentAPI) - Add Notification API (issue #171) [#190](https://github.com/swissfintechinnovations/ca-payment/pull/190)
+- AIS/PSS (accountAPI/paymentAPI) - Alignment of SFTI with bLink API specification (issue #189) [#191](https://github.com/swissfintechinnovations/ca-payment/pull/191)
+- AIS/PSS (accountAPI/paymentAPI) - Remove stale webhook specification files [#198](https://github.com/swissfintechinnovations/ca-payment/pull/198)
+- AIS/PSS (accountAPI/paymentAPI) - Clarify limit parameter behavior when requested limit exceeds provider maximum (issue #206) [#209](https://github.com/swissfintechinnovations/ca-payment/pull/209)
+- AIS/PSS (accountAPI/paymentAPI) - Fix id description in event notification webhook schemas (issue #210) [#211](https://github.com/swissfintechinnovations/ca-payment/pull/211)
+- AIS/PSS (accountAPI/paymentAPI) - v7 review corrections for Notification API and date-time wording (issue #212) [#215](https://github.com/swissfintechinnovations/ca-payment/pull/215)
+- AIS/PSS (accountAPI/paymentAPI) - Delete unused schema files (issue #214) [#216](https://github.com/swissfintechinnovations/ca-payment/pull/216)
+- AIS/PSS (accountAPI/paymentAPI) - v7 review corrections, payment status and typos (issue #213) [#217](https://github.com/swissfintechinnovations/ca-payment/pull/217)
+
 
 ---
 
@@ -34,7 +62,7 @@ timeline
 - v5.0.0 - 21. Feb 25 : covers all required and discussed changes for the next major version (for more details see below)
 
 
-### Release v6.0.0 -- latest
+### Release v6.0.0
 
 This major version covers all features to further improve the existing account and payment APIs and also covers enhancements out of the latest SPS version.
 
